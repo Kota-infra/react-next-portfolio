@@ -1,6 +1,6 @@
 export const profile = {
   name: "福田 康太",
-  role: "Webエンジニアを目指す学生",
+  role: "インフラエンジニアを目指す学生",
   introduction:
     "HTML、CSS、JavaScript、Reactを学びながら、使う人に伝わるWebサイトを制作しています。",
   location: "京都",

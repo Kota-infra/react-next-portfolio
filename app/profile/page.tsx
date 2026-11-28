@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import { profile } from "@/data/profile";
 import styles from "./page.module.css";
+import { LearningNote } from "@/components/LearningNote";
 
 export const metadata: Metadata = {
   title: "プロフィール",
@@ -15,7 +16,6 @@ export default function ProfilePage() {
         <h1>プロフィール</h1>
         <p>{profile.introduction}</p>
       </header>
-
       <div className={styles.sections}>
         <section className={styles.section}>
           <h2>基本情報</h2>
@@ -64,6 +64,7 @@ export default function ProfilePage() {
           </ul>
         </section>
       </div>
+      <LearningNote />
     </Container>
   );
 }
